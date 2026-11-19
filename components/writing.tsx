@@ -16,6 +16,14 @@ interface Post {
 
 const posts: Post[] = [
   {
+    title: "My Idempotency Library Promised Exactly-Once. An Outside Tester Made It Charge Twice.",
+    excerpt: "An independent lab found three ways mcp-tool-idempotency 0.1.0 could fire a committed side effect twice and still report success. This is the story of what broke, why exactly-once was the wrong promise, how 0.2.0 fixes it, and where the external verification stops.",
+    link: "/writing/my-idempotency-library-charged-twice",
+    date: "Nov 2026",
+    tags: ["AI Reliability", "MCP", "Open Source", "Postmortem"],
+    internal: true,
+  },
+  {
     title: "FDE Field Notes: Starting an AI-Native Build With a Facilities Audit",
     excerpt: "New engagement: designing a custom AI-native operating system for a Mexican waste management company with zero digital infrastructure today. Before any architecture gets decided, it starts with a levantamiento - a real facilities walkthrough.",
     link: "/writing/fde-field-notes-ai-native-build-facilities-audit",
