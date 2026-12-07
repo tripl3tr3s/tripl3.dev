@@ -28,6 +28,34 @@ describe("portfolio data contracts", () => {
     })
   })
 
+  it("lists the public CFDI eval and Tramaloom after the evaluation lab", () => {
+    expect(caseStudies.map((project) => project.id)).toEqual([
+      "sat-mcp",
+      "disai-conta",
+      "ai-reliability-lab",
+      "cfdi-eval",
+      "tramaloom",
+    ])
+  })
+
+  it("backs every verified case study with public links", () => {
+    const verified = caseStudies.filter((project) => project.status === "verified")
+    expect(verified.map((project) => project.id)).toEqual(["cfdi-eval", "tramaloom"])
+    for (const project of verified) {
+      expect(project.links.length).toBeGreaterThan(0)
+      for (const link of project.links) {
+        expect(isPublicUrl(link.href)).toBe(true)
+      }
+    }
+  })
+
+  it("gives every case study a visual: video, image or highlight", () => {
+    for (const project of caseStudies) {
+      const visuals = [project.video, project.image, project.highlight].filter(Boolean)
+      expect(visuals).toHaveLength(1)
+    }
+  })
+
   it("does not reuse external destinations for distinct project records", () => {
     const links = [...caseStudies, ...openSourceProjects]
       .flatMap((item) => item.links)

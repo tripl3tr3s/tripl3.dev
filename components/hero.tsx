@@ -17,8 +17,8 @@ export default function Hero() {
             <a href="/cv" className="inline-flex min-h-12 items-center justify-center rounded-xl border border-border bg-background/50 px-6 py-3 font-semibold transition-colors hover:border-primary/50 hover:bg-primary/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" data-evento="cv-abierto" data-evento-origen="hero">View resume</a>
           </div>
           <dl className="mt-9 grid max-w-xl grid-cols-3 gap-3 border-t border-border/70 pt-5">
-            <div><dt className="text-xs text-muted-foreground">MCP surface</dt><dd className="mt-1 font-mono text-lg font-bold">43 tools</dd></div>
-            <div><dt className="text-xs text-muted-foreground">Test suite</dt><dd className="mt-1 font-mono text-lg font-bold">6,000+</dd></div>
+            <div><dt className="text-xs text-muted-foreground">MCP surface</dt><dd className="mt-1 font-mono text-lg font-bold">46 tools</dd></div>
+            <div><dt className="text-xs text-muted-foreground">Test suite</dt><dd className="mt-1 font-mono text-lg font-bold">8,900+</dd></div>
             <div><dt className="text-xs text-muted-foreground">Public proof</dt><dd className="mt-1 font-mono text-lg font-bold">1 pkg + 3 repos</dd></div>
           </dl>
         </div>

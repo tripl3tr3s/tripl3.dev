@@ -18,5 +18,7 @@ describe("Hero", () => {
     expect(screen.getByRole("link", { name: "View resume" })).toHaveAttribute("href", "/cv")
     expect(screen.getByLabelText("Interactive agent system topology")).toBeInTheDocument()
     expect(screen.getByText("1 pkg + 3 repos")).toBeInTheDocument()
+    expect(screen.getByText("46 tools")).toBeInTheDocument()
+    expect(screen.getByText("8,900+")).toBeInTheDocument()
   })
 })
