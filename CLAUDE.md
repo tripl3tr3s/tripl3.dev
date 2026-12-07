@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Static portfolio website for Triple Tres (333-RESEARCH) — an AI automation consultancy targeting Mexican SMEs. Built with Next.js 15.2.4 / React 18 / TypeScript, deployed to GitHub Pages via static export (`out/` directory).
+Static portfolio website for Triple Tres (333-RESEARCH) — an AI automation consultancy targeting Mexican SMEs. Built with Next.js 16 / React 19 / TypeScript, deployed to GitHub Pages via static export (`out/` directory).
 
 ## Development Commands
 
@@ -17,7 +17,7 @@ pnpm lint         # ESLint check
 
 Deployment is automatic: push to `main` → GitHub Actions builds and deploys to GitHub Pages.
 
-Note: `typescript.ignoreBuildErrors` and `eslint.ignoreDuringBuilds` are both `true` in `next.config.mjs` — the build will not fail on type or lint errors.
+`pnpm build` does not run the linter. Run `pnpm lint` and `pnpm typecheck` separately; CI runs both on every pull request.
 
 ## Architecture
 
@@ -70,6 +70,10 @@ Tailwind CSS 3.4 with CSS variables (HSL) defined in `app/globals.css`. Dark mod
 - `images.unoptimized: true` — use plain `<img>` or Next.js `<Image>` with explicit dimensions; optimization is disabled
 - `basePath` and `assetPrefix` are empty strings — site is served from a custom domain root (`public/CNAME` contains the domain)
 - No server-side features (API routes, server actions, middleware) — this is a fully static site
+
+## How changes ship
+
+Branch, draft PR with `.github/pull_request_template.md`, human review, squash merge by the maintainer (merging to `main` deploys). Principles, the decision log, catches and postmortems are in [ENGINEERING.md](ENGINEERING.md); the full workflow is in `~/.claude/rules/adlc.md`. Before handoff, run the whole CI list: `pnpm lint && pnpm typecheck && pnpm test:coverage && pnpm build && pnpm test:e2e`.
 
 ## Repository Notes
 
