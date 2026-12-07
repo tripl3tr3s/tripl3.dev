@@ -8,7 +8,7 @@ import { AnalyticsTracker } from "@/components/analytics-tracker"
 
 export const metadata: Metadata = {
   title: "Triple Tres | AI Software Engineer · MCP Protocol · LLM Systems",
-  description: "AI Software Engineer shipping production LLM systems: 43-tool MCP servers, 3-tier multi-agent orchestration with Claude API, and n8n automation for Mexican businesses.",
+  description: "AI Software Engineer shipping production LLM systems: 46-tool MCP servers, 3-tier multi-agent orchestration with Claude API, and n8n automation for Mexican businesses.",
   generator: 'Triple Tres',
   applicationName: 'Triple Tres',
   keywords: ['MCP Protocol', 'Model Context Protocol', 'AI Software Engineer', 'LLM Orchestration', 'Multi-Agent Systems', 'Claude API', 'Anthropic', 'n8n', 'AI automation', 'agentic systems', 'CFDI', 'Mexican PyMEs', 'TypeScript', 'Next.js'],

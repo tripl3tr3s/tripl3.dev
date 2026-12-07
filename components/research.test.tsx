@@ -9,8 +9,8 @@ describe("Research evidence cards", () => {
   it("renders the four evidence metrics as named cards", () => {
     render(<Research />)
 
-    expect(screen.getByLabelText("MCP tool surface: 43 tools")).toBeInTheDocument()
-    expect(screen.getByLabelText("Automated tests: 6,000+")).toBeInTheDocument()
+    expect(screen.getByLabelText("MCP tool surface: 46 tools")).toBeInTheDocument()
+    expect(screen.getByLabelText("Automated tests: 8,900+")).toBeInTheDocument()
     expect(screen.getByLabelText("Public building blocks: 1 package + 3 repos")).toBeInTheDocument()
     expect(screen.getByLabelText("Reliability benchmark: v2 contract")).toBeInTheDocument()
   })

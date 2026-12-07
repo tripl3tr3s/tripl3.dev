@@ -195,7 +195,7 @@ export default function About() {
                   one-click approval flows wired into the agent pipeline for irreversible operations.
                 </li>
                 <li>
-                  <strong className="font-semibold text-foreground">Production discipline</strong>: 6,000+ tests,
+                  <strong className="font-semibold text-foreground">Production discipline</strong>: 8,900+ tests,
                   91%+ coverage, CI/CD, schema validation at every boundary, conventional commits, drift guards.
                   The hygiene that makes solo-built work safe to hand to a team.
                 </li>
