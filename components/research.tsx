@@ -209,14 +209,14 @@ export default function Research() {
                   <CaseStudyVideo src={project.video.src} poster={project.video.poster} title={project.title} />
                 ) : project.image ? (
                   <Image src={project.image} alt={`${project.title} interface`} width={900} height={600} className="h-full w-full object-cover opacity-80 transition-transform duration-500 group-hover:scale-[1.025]" />
-                ) : (
+                ) : project.highlight ? (
                   <div className="flex h-full min-h-64 items-center justify-center p-8 topology-grid">
                     <div className="rounded-2xl border border-primary/30 bg-black/80 p-7 text-center shadow-[0_0_60px_hsl(var(--primary)/0.15)]">
-                      <p className="font-mono text-xs uppercase tracking-[0.2em] text-primary">direct vs routed</p>
-                      <p className="mt-3 text-3xl font-black text-white">eval / score / compare</p>
+                      <p className="font-mono text-xs uppercase tracking-[0.2em] text-primary">{project.highlight.label}</p>
+                      <p className="mt-3 text-3xl font-black text-white">{project.highlight.value}</p>
                     </div>
                   </div>
-                )}
+                ) : null}
                 <span className="absolute bottom-4 left-4 rounded-full border border-white/15 bg-black/75 px-3 py-1 font-mono text-xs text-white">0{index + 1}</span>
               </div>
 

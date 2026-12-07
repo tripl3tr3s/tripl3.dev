@@ -26,4 +26,22 @@ describe("Research evidence cards", () => {
     expect(screen.getByRole("button", { name: "Play AI Reliability and Evaluation Lab demonstration" })).toBeInTheDocument()
     expect(screen.getByText("03")).toHaveClass("bottom-4", "left-4")
   })
+
+  it("shows the CFDI eval's headline result instead of an image", () => {
+    render(<Research />)
+
+    const caseStudy = document.querySelector('[data-caso="cfdi-eval"]')
+    expect(caseStudy).not.toBeNull()
+    expect(caseStudy).toHaveTextContent("trials passed, without vs with the rules")
+    expect(caseStudy).toHaveTextContent("24/75 vs 24/25")
+    expect(caseStudy).not.toHaveTextContent("direct vs routed")
+  })
+
+  it("shows the Tramaloom studio screenshot with links to the site and the code", () => {
+    render(<Research />)
+
+    expect(screen.getByAltText("Tramaloom interface")).toHaveAttribute("src", expect.stringContaining("tramaloom-studio.webp"))
+    expect(screen.getByRole("link", { name: /Open the studio/ })).toHaveAttribute("href", "https://tramaloom.com")
+    expect(screen.getByText("05")).toBeInTheDocument()
+  })
 })

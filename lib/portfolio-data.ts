@@ -32,6 +32,11 @@ export interface CaseStudy {
   readonly status: EvidenceStatus
   readonly links: readonly ProjectLink[]
   readonly image?: string
+  /** Shown in place of an image or video: a short label and the case's headline result. */
+  readonly highlight?: {
+    readonly label: string
+    readonly value: string
+  }
   readonly video?: {
     readonly src: string
     readonly poster: string
@@ -132,6 +137,39 @@ export const caseStudies = [
       src: "/ai-reliability-eval-lab-demo.mp4",
       poster: "/ai-reliability-eval-lab-demo-poster.webp",
     },
+  },
+  {
+    id: "cfdi-eval",
+    eyebrow: "Domain evaluation",
+    title: "CFDI 4.0 Rule-Application Eval",
+    problem: "Find out whether frontier models apply current Mexican invoicing and payroll rules precisely enough for an accountant to file the answer, where one wrong field means a rejected invoice.",
+    architecture: "Five expert-built tasks graded by deterministic code, no LLM judge. Five frontier models through the Anthropic API and OpenRouter, three trials each, with and without the current rules in the prompt.",
+    safeguards: ["Graders tested against 42 wrong and 26 valid answers", "Every model failure checked against SAT sources", "One configuration per run, recorded with its commit"],
+    ownership: "Built solo for the micro1 Eval Hackathon: chose the domain and failure modes, verified every rule and reference answer against primary sources.",
+    status: "verified",
+    links: [
+      { label: "View repository", href: "https://github.com/tripl3tr3s/cfdi-eval" },
+      { label: "Watch the walkthrough", href: "https://www.loom.com/share/0f3e8bc819614aa78560eea0304915a5" },
+    ],
+    highlight: {
+      label: "trials passed, without vs with the rules",
+      value: "24/75 vs 24/25",
+    },
+  },
+  {
+    id: "tramaloom",
+    eyebrow: "Creative tooling",
+    title: "Tramaloom",
+    problem: "Let people make generative art by stacking layers and moving sliders, with every picture reproducible from a document and a seed in any browser.",
+    architecture: "A TypeScript monorepo: a seeded engine with named random streams and 24 modules, rendered in a Web Worker to SVG and Canvas, and a React studio that works offline as a PWA. No server, no account.",
+    safeguards: ["Same picture in every browser, checked on every change", "User code sandboxed with no network access", "Shared code runs only after explicit consent"],
+    ownership: "Designed and built solo; English and Spanish, MIT licensed.",
+    status: "verified",
+    links: [
+      { label: "Open the studio", href: "https://tramaloom.com" },
+      { label: "View repository", href: "https://github.com/tripl3tr3s/tramaloom" },
+    ],
+    image: "/tramaloom-studio.webp",
   },
 ] satisfies readonly CaseStudy[]
 
