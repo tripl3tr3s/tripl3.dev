@@ -6,8 +6,9 @@ test("presents the hiring proposition and core evidence", async ({ page }) => {
 
   await expect(page.getByRole("heading", { level: 1, name: "I build reliable AI systems that ship." })).toBeVisible()
   await expect(page.getByRole("link", { name: "Explore systems" })).toHaveAttribute("href", "#work")
-  await expect(page.getByText("43 tools").first()).toBeVisible()
+  await expect(page.getByText("46 tools").first()).toBeVisible()
   await expect(page.getByRole("heading", { name: "AI Reliability and Evaluation Lab" })).toBeVisible()
+  await expect(page.getByRole("heading", { name: "CFDI 4.0 Rule-Application Eval" })).toBeVisible()
 })
 
 test("supports keyboard exploration of the agent topology", async ({ page }) => {
