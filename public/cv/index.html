@@ -837,7 +837,7 @@
 
       <main class="main">
         <div class="header-role">
-          AI Engineer · Production LLM &amp; Agentic Systems on Structured Financial Data
+          AI Engineer · Production Agents, MCP Servers &amp; LLM Evals
         </div>
 
         <div class="profile-headline">
@@ -847,14 +847,16 @@
             fiscal compliance, where a wrong output is a legal filing with the tax authority.
             Shipped solo: a production <strong>MCP server (46 tools)</strong>, a three-tier Claude
             orchestration layer with cost-aware model routing, and a full AI-native compliance
-            platform (in private beta) with chat interface, STT input, CI-gated evals, end-to-end
-            observability, multi-tenant security, human-in-the-loop approval on irreversible
-            operations, and <strong>8,900+ tests across two repos</strong>.
+            platform (in private beta) with CI-gated evals, end-to-end observability, multi-tenant
+            security, human-in-the-loop approval on irreversible operations, and <strong>8,900+
+            tests across two repos</strong>. My open-source eval of five frontier models on Mexican
+            e-invoicing found <strong>0-80% task pass rates despite 81-99% field accuracy</strong>,
+            closing to 24 of 25 passes once the current rules are in context.
           </p>
           <p>
             Previously led development at RetailDAO, where I ran smart-contract audits and executed
             the on-chain governance action that <strong>permanently capped the token supply</strong>,
-            removing inflation and honeypot risk for holders. Python and TypeScript/Node. Async
+            removing inflation and honeypot risk for holders. TypeScript/Node (production) and Python. Async
             collaboration with North American teams; <strong>English-first documentation</strong>.
           </p>
         </div>
@@ -882,11 +884,11 @@
               <span class="stack-pill">MCP</span><span class="stack-pill">TypeScript</span><span class="stack-pill">Railway</span>
             </li>
             <li>
-              <strong>Three-tier agentic orchestration on Claude.</strong> Haiku 4.5 router with a
+              <strong>Three-tier agentic orchestration on Claude.</strong> Haiku 5.5 router with a
               deterministic regex tie-break across 10 fiscal domains, 10 domain agents using native
               tool use with agentic loops and self-correction, server-synced tool allowlists, and
-              cost-aware executioner routing (Sonnet 4.6 standard, Sonnet 5 advanced, Opus 4.8
-              escalation).
+              cost-aware executioner routing (Sonnet 5.5 standard, Opus 5.5 at high effort for carta
+              porte, payroll, payments and compliance).
               <span class="stack-pill">Claude API</span><span class="stack-pill">Tool Use</span><span class="stack-pill">Multi-Agent</span>
             </li>
             <li>
@@ -921,7 +923,7 @@
               <span class="stack-pill">Evals</span><span class="stack-pill">Langfuse</span><span class="stack-pill">Vitest</span>
             </li>
             <li>
-              <strong>Production ownership.</strong> 28 architecture decision records and 8 written
+              <strong>Production ownership.</strong> 32 architecture decision records and 9 written
               postmortems (cross-tenant credential fallback, a bypassable rate limiter, untraced PAC
               routes), each tracing root cause and blast radius to a fix and a generalizable lesson.
             </li>
@@ -1157,9 +1159,16 @@
             </dd>
           </div>
           <div class="skill-row">
+            <dt>Evals</dt>
+            <dd>
+              Eval design, deterministic graders validated with counterexamples, pass^k,
+              confidence intervals, OpenRouter
+            </dd>
+          </div>
+          <div class="skill-row">
             <dt>Languages &amp; Backend</dt>
             <dd>
-              Python, TypeScript, Node.js, SQL, REST APIs, object-oriented design (abstract base
+              TypeScript, Node.js, Python, SQL, REST APIs, object-oriented design (abstract base
               classes, interface-based DI, strategy pattern), multi-service architecture, streaming /
               server-sent events (SSE), Streamable HTTP (stateless MCP 2026-07-28)
             </dd>
@@ -1173,13 +1182,13 @@
           </div>
           <div class="skill-row">
             <dt>Frontend</dt>
-            <dd>React, Next.js, Tailwind CSS, shadcn/ui</dd>
+            <dd>React, Next.js, Tailwind CSS, shadcn/ui, Canvas/SVG, Web Workers, PWA</dd>
           </div>
           <div class="skill-row">
             <dt>DevOps &amp; Practices</dt>
             <dd>
-              Docker, CI/CD (GitHub Actions), Git, Railway, Vercel, automated testing (Vitest,
-              Playwright), schema validation (Zod), observability (Langfuse, Sentry), ADRs and
+              CI/CD (GitHub Actions), Git, Railway, Vercel, Vitest,
+              Playwright, Zod, observability (Langfuse, Sentry), ADRs and
               postmortems, technical documentation
             </dd>
           </div>
@@ -1196,23 +1205,31 @@
               Claude Code, Gemini CLI, Zed, OpenCode (daily production use), AI-driven code review
             </dd>
           </div>
-          <div class="skill-row">
-            <dt>Customer-Facing</dt>
-            <dd>
-              Customer discovery, requirements gathering, solution delivery, UAT, stakeholder
-              collaboration
-            </dd>
-          </div>
         </dl>
 
         <div class="section-title">Selected Projects</div>
         <div class="project-grid">
           <div class="project-card">
+            <h4>CFDI 4.0 Rule-Application Eval</h4>
+            <p>
+              Open-source eval (micro1 Eval Hackathon): five expert CFDI and payroll tasks,
+              deterministic graders tested against 42 wrong and 26 valid answers. Five frontier
+              models passed 0-80% without the rules, 24 of 25 tries with them.
+              <a href="https://github.com/tripl3tr3s/cfdi-eval" data-umami-event="cv-proyecto-cfdi-eval">Repository</a>
+            </p>
+            <div class="proj-stack">
+              <span class="proj-tag">Evals</span>
+              <span class="proj-tag">Python</span>
+              <span class="proj-tag">Anthropic API</span>
+              <span class="proj-tag">Open Source</span>
+            </div>
+          </div>
+          <div class="project-card">
             <h4>SAT-MCP Server</h4>
             <p>
               Production MCP server for Mexican fiscal compliance. 46 tools, 18 prompts, 95
               resources, 9 in-chat MCP Apps; stateless Streamable HTTP (MCP 2026-07-28) with
-              backward compatibility. 6,400+ tests, 97% line / 90% branch coverage.
+              backward compatibility. 6,100+ tests, 97% line / 90% branch coverage.
             </p>
             <div class="proj-stack">
               <span class="proj-tag">TypeScript</span>
@@ -1225,10 +1242,9 @@
           <div class="project-card">
             <h4>DISAI-Conta</h4>
             <p>
-              AI-native fiscal compliance platform for accounting firms, in private beta. Routing
-              agent plus 10 domain agents, scoped allowlists, live context injection, CI-gated
-              routing evals, supplier-network risk graph, human-in-the-loop compliance dashboard.
-              2,500+ tests.
+              AI-native fiscal compliance platform for accounting firms, in private beta. Router
+              plus 10 domain agents, scoped allowlists, CI-gated routing evals, supplier risk graph,
+              HITL dashboard. 2,800+ tests.
             </p>
             <div class="proj-stack">
               <span class="proj-tag">Next.js 16</span>
@@ -1256,9 +1272,9 @@
           <div class="project-card">
             <h4>AI Reliability &amp; Evaluation Lab</h4>
             <p>
-              Reproducible benchmark for bounded tool-using agents: direct Sonnet 5 vs routed
-              Haiku/Sonnet on fictional fiscal data. Hashed immutable datasets, versioned pricing,
-              hard spend ceilings in CI, and reports generated only from raw run logs.
+              Benchmark and go-live gate for tool-using agents: direct Sonnet 5.5 vs routed
+              Haiku/Sonnet/Opus 5.5 on fictional fiscal data. Hashed datasets, CI spend ceilings.
+              Live runs pending.
             </p>
             <div class="proj-stack">
               <span class="proj-tag">Evals</span>
@@ -1268,6 +1284,21 @@
             </div>
           </div>
           <div class="project-card">
+            <h4>Tramaloom</h4>
+            <p>
+              Open-source generative-art studio, entirely in the browser: deterministic engine with
+              24 modules, sandboxed user code, plotter export, EN/ES. 340 unit and 56 cross-browser
+              E2E tests.
+              <a href="https://tramaloom.com" data-umami-event="cv-proyecto-tramaloom">tramaloom.com</a>
+            </p>
+            <div class="proj-stack">
+              <span class="proj-tag">TypeScript</span>
+              <span class="proj-tag">Canvas/SVG</span>
+              <span class="proj-tag">Playwright</span>
+              <span class="proj-tag">Open Source</span>
+            </div>
+          </div>
+          <div class="project-card project-card-full">
             <h4>Technical Writing</h4>
             <p>
               Engineering write-ups at <a href="https://tripl3.dev/writing" data-umami-event="cv-writing">tripl3.dev/writing</a>:
@@ -1277,20 +1308,6 @@
             <div class="proj-stack">
               <span class="proj-tag">Writing</span>
               <span class="proj-tag">Architecture</span>
-            </div>
-          </div>
-          <div class="project-card">
-            <h4>n8n AI Automation Stack</h4>
-            <p>
-              Self-hosted n8n ultra-lean instance with direct MCP server/client integration and
-              sub-agents per document type; replaced Zapier/Make for an ~80% recurring-cost
-              reduction.
-            </p>
-            <div class="proj-stack">
-              <span class="proj-tag">n8n</span>
-              <span class="proj-tag">MCP</span>
-              <span class="proj-tag">LLM Agents</span>
-              <span class="proj-tag">Docker</span>
             </div>
           </div>
         </div>
