@@ -9,6 +9,7 @@ The site presents the work as evidence rather than claims. Every case study in t
 - **Research**: case studies of shipped systems (SAT-MCP, DISAI-Conta, the CFDI 4.0 rule-application eval, Tramaloom, the AI Reliability and Evaluation Lab) and open-source libraries, with an interactive agent-topology diagram.
 - **Writing** (`/writing`): posts written in Markdown in `content/writing/` and rendered at build time.
 - **CV** (`/cv`): an on-screen CV plus a downloadable ATS-safe PDF.
+- **Entropy collapse, visualized** (`/entropy-collapse`): an interactive policy-gradient simulation of why penalizing a rare token sharpens a softmax distribution, and how top-p sampling prevents it. Written as an entry to the 3Blue1Brown Talent challenge.
 - About, certifications and a contact form (sent through Web3Forms).
 - English and Spanish copy, light and dark themes.
 
@@ -47,12 +48,13 @@ pnpm dev            # http://localhost:3000
 ## Project layout
 
 ```
-app/            routes: / (single page), /writing, /cv
+app/            routes: / (single page), /writing, /cv, /entropy-collapse
 components/     page sections and UI
 lib/            portfolio data, translations, analytics, writing pipeline
 content/        writing posts (Markdown)
 cv-src/         ATS-safe CV source for the PDF
 public/cv/      on-screen CV and the built PDF
+public/entropy-collapse/  the standalone demo page
 e2e/            Playwright specs
 docs/           decision records and postmortems
 ```
