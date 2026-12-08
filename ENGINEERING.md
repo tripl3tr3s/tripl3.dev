@@ -47,5 +47,4 @@ Real defects caught before or after merge, and what caught them. Kept to learn w
 
 ## Trade-offs we carry
 
-- **Two lockfiles.** `package-lock.json` and `pnpm-lock.yaml` both exist; pnpm (`--frozen-lockfile` in CI) is the one that counts. The npm lockfile stays until someone confirms nothing else reads it.
 - **Coverage is measured on three modules only** (`lib/contact-schema.ts`, `lib/portfolio-data.ts`, `lib/topology-policy.ts`). Components are covered by unit and E2E tests but not by the threshold. Widen it if a component bug gets past both.
