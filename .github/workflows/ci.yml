@@ -18,6 +18,9 @@ concurrency:
 
 jobs:
   checks:
+    # Required by the "Protect main" ruleset (id 29002060), matched by this exact
+    # name. Renaming it blocks every merge until the ruleset is updated too; see
+    # docs/decisions/2026-12-08-protect-main-with-a-ruleset.md.
     name: Lint, test, build, E2E
     runs-on: ubuntu-latest
     timeout-minutes: 20
