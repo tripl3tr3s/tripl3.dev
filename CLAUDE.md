@@ -25,6 +25,7 @@ Deployment is automatic: push to `main` → GitHub Actions builds and deploys to
 
 - `/` — single-page portfolio (all sections in `app/page.tsx`)
 - `/cv` — iframe embed of `/public/cv/index.html` (the actual CV HTML file lives in `public/cv/`)
+- `/entropy-collapse` - iframe embed of `public/demos/entropy-collapse/index.html`. Standalone demos live under `public/demos/`, never in a `public/` folder named like a route: GitHub Pages and the local `serve` resolve that clash differently
 
 ### Internationalization
 
