@@ -28,19 +28,20 @@ describe("portfolio data contracts", () => {
     })
   })
 
-  it("lists the public CFDI eval and Tramaloom after the evaluation lab", () => {
+  it("lists the public CFDI eval, Tramaloom and the entropy-collapse demo after the evaluation lab", () => {
     expect(caseStudies.map((project) => project.id)).toEqual([
       "sat-mcp",
       "disai-conta",
       "ai-reliability-lab",
       "cfdi-eval",
       "tramaloom",
+      "entropy-collapse",
     ])
   })
 
   it("backs every verified case study with public links", () => {
     const verified = caseStudies.filter((project) => project.status === "verified")
-    expect(verified.map((project) => project.id)).toEqual(["cfdi-eval", "tramaloom"])
+    expect(verified.map((project) => project.id)).toEqual(["cfdi-eval", "tramaloom", "entropy-collapse"])
     for (const project of verified) {
       expect(project.links.length).toBeGreaterThan(0)
       for (const link of project.links) {

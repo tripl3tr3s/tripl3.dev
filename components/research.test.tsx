@@ -44,4 +44,20 @@ describe("Research evidence cards", () => {
     expect(screen.getByRole("link", { name: /Open the studio/ })).toHaveAttribute("href", "https://tramaloom.com")
     expect(screen.getByText("05")).toBeInTheDocument()
   })
+
+  it("shows the entropy-collapse simulation mid-run, linking to the live page", () => {
+    render(<Research />)
+
+    const caseStudy = document.querySelector('[data-caso="entropy-collapse"]')
+    expect(caseStudy).not.toBeNull()
+    expect(screen.getByAltText("Entropy Collapse, Visualized interface")).toHaveAttribute(
+      "src",
+      expect.stringContaining("entropy-collapse-sim.webp"),
+    )
+    expect(screen.getByRole("link", { name: /Run the simulation/ })).toHaveAttribute(
+      "href",
+      "https://tripl3.dev/entropy-collapse",
+    )
+    expect(screen.getByText("06")).toBeInTheDocument()
+  })
 })
