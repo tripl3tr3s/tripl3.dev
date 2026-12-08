@@ -27,6 +27,8 @@ AI agents (Claude Code) write a share of the code here. Their commits carry a `C
 | --- | --- | --- |
 | 2026-12-08 | [Protect `main` with a ruleset that requires CI](docs/decisions/2026-12-08-protect-main-with-a-ruleset.md) | Accepted |
 | 2026-12-08 | [pnpm is the only package manager; remove the npm lockfile](docs/decisions/2026-12-08-pnpm-is-the-only-package-manager.md) | Accepted |
+| 2026-12-08 | [Self-host the entropy-collapse demo's fonts](docs/decisions/2026-12-08-self-host-demo-fonts.md) | Accepted |
+| 2026-12-08 | [Keep the CV at /cv despite its static-export path clash](docs/decisions/2026-12-08-keep-the-cv-path.md) | Accepted |
 
 Index and naming: [docs/decisions/](docs/decisions/README.md).
 

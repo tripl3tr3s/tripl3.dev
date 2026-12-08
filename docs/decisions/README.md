@@ -8,3 +8,5 @@ Files are named `YYYY-MM-DD-<slug>.md` (date of the decision), so records writte
 | --- | --- | --- |
 | 2026-12-08 | [Protect `main` with a ruleset that requires CI](2026-12-08-protect-main-with-a-ruleset.md) | Accepted |
 | 2026-12-08 | [pnpm is the only package manager; remove the npm lockfile](2026-12-08-pnpm-is-the-only-package-manager.md) | Accepted |
+| 2026-12-08 | [Self-host the entropy-collapse demo's fonts](2026-12-08-self-host-demo-fonts.md) | Accepted |
+| 2026-12-08 | [Keep the CV at /cv despite its static-export path clash](2026-12-08-keep-the-cv-path.md) | Accepted |
