@@ -2,14 +2,16 @@
 title: "Punishing One Rare Token Makes the Whole Model More Certain"
 excerpt: "A three-token walk through the policy-gradient update behind entropy collapse: why penalizing a rare token hands its probability to whichever token was already winning, why the runner-up loses too, and how top-p sampling keeps the loop from starting. With a live simulation to run alongside."
 tags: ["Reinforcement Learning", "LLMs", "Interactive"]
-draft: true
+draft: false
 ---
 
-Train a language model with reinforcement learning for long enough and its outputs get narrower. The same phrasings, the same openings, the same answer to every variation of a question. The usual name for it is entropy collapse: the model's probability distribution over the next token sharpens until one choice takes almost all of it.
+Few months ago, one day after watching Grant Sanderson's lecture on high dimensional spheres, I discovered his new initiative called /talent that I really loved and immediately 3B1B and Grant himself climbed up several steps in my personal heroes ladder/tier list, I mean, how awesome is that‽ It took me a couple of weeks to decide which challenge to take and finally I chose Cognition's one, started consuming almost all the papers related and relevant, data available about RLVR and Cognition's posts about their recent tuned models launch. That took me another couple of weeks of surfing between projects and going deep enough to feel comfortable submitting an entry.
+
+The core idea behind the challenge is: Train a language model with reinforcement learning for long enough and its outputs get narrower. The same phrasings, the same openings, the same answer to every variation of a question. The usual name for it is entropy collapse: the model's probability distribution over the next token sharpens until one choice takes almost all of it.
 
 The intuitive explanation is that the model gets rewarded for its favorite answers and doubles down on them. That's part of it, but the more surprising part is that **punishing** a bad answer has the same effect. Penalize one rare, off-track token, and the probability it gives up doesn't spread out evenly. It goes mostly to the token that was already winning.
 
-I built [a live simulation of this](/entropy-collapse) as my entry to the 3Blue1Brown Talent challenge. This post walks through the math it runs, small enough to check by hand. Open the simulation next to it if you want to watch each step happen.
+I built [a live simulation of this](/entropy-collapse) as my entry to the Talent challenge. This post walks through the math it runs, small enough to check by hand. Open the simulation next to it if you want to watch each step happen.
 
 ## The setup: three tokens and a softmax
 
