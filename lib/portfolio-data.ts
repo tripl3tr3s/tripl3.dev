@@ -171,6 +171,18 @@ export const caseStudies = [
     ],
     image: "/tramaloom-studio.webp",
   },
+  {
+    id: "entropy-collapse",
+    eyebrow: "Interactive explainer",
+    title: "Entropy Collapse, Visualized",
+    problem: "Show why reinforcement learning on a language model loses diversity: penalizing one rare token raises every other token in proportion to its current probability, so the token already in the lead pulls further ahead.",
+    architecture: "A live policy-gradient simulation of three tokens under softmax. Adjustable logits, penalty strength and top-p threshold, an entropy trace, and the derivation it runs, all on one static page.",
+    safeguards: ["The update rule is derived on the page, step by step", "Top-p keeps the rare token from being sampled, so the collapse never starts", "Explains replaying the sampler's mask at training time so both sides agree"],
+    ownership: "Written and built solo as an entry to the 3Blue1Brown Talent challenge.",
+    status: "verified",
+    links: [{ label: "Run the simulation", href: "https://tripl3.dev/entropy-collapse" }],
+    image: "/entropy-collapse-sim.webp",
+  },
 ] satisfies readonly CaseStudy[]
 
 export const openSourceProjects = [

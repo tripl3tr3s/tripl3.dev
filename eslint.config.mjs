@@ -5,5 +5,5 @@ import nextTypeScript from "eslint-config-next/typescript"
 export default defineConfig([
   ...nextVitals,
   ...nextTypeScript,
-  globalIgnores([".next/**", "out/**", "public/entropy-collapse/**", "public/cv/**"]),
+  globalIgnores([".next/**", "out/**", "public/demos/**", "public/cv/**"]),
 ])

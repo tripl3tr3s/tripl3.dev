@@ -54,7 +54,7 @@ lib/            portfolio data, translations, analytics, writing pipeline
 content/        writing posts (Markdown)
 cv-src/         ATS-safe CV source for the PDF
 public/cv/      on-screen CV and the built PDF
-public/entropy-collapse/  the standalone demo page
+public/demos/   standalone demo pages, framed by their routes
 e2e/            Playwright specs
 docs/           decision records and postmortems
 ```
