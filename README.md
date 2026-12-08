@@ -28,42 +28,33 @@ Follow these steps to run the site locally or use it as a template for your own 
 
 ### Prerequisites
 
-- **Node.js** 22 or later (CI uses 22).
-- **pnpm**: the version is pinned in `package.json` (`packageManager`); `corepack enable` picks it up.
-- **Git**: to clone the repository.
+- **Node.js**: Ensure you have Node.js installed (v18 or later recommended). Download it from [nodejs.org](https://nodejs.org/).
+- **Git**: To clone the repository.
 
 ### Steps
 
-1. **Clone the repository**:
+1. **Clone the Repository**:
 
    ```bash
-   git clone https://github.com/tripl3tr3s/tripl3.dev.git
-   cd tripl3.dev
-   ```
-
-2. **Install dependencies**:
-
-   ```bash
-   pnpm install
-   ```
-
-3. **Run the development server** (hot-reloads edits in `app/`, `components/` and `public/`):
-
-   ```bash
-   pnpm dev
-   ```
-
-4. **Build the static site** into `out/`:
-
-   ```bash
-   pnpm build
-   ```
-
-5. **Preview the build**:
-
-   ```bash
-   pnpm start
-   ```
+   git clone https://github.com/tripl3tr3s/333web.git
+   cd 333web/webpage
+2. **Install Dependencies**:
+   '''bash
+   npm install
+   //This installs Next.js, React, TypeScript, Tailwind CSS,and other dependencies listed in package.json
+3. **Run the Development Server**:
+   '''bash
+   npm run dev
+   //Open Local Host in your Browser to see the site live.
+   //Edit files in /app, /components, and/or /public to customize the site, changes wil hot-reload.
+4. **Build for Production**:
+   '''bash
+   npm run build
+   //This generates a static site in the out/ folder.
+5. **Serve the Static Site**:
+   '''bash
+   npx serve out
+   //Visit localhost to preview the production build.
 
 ## Using as a Template
 
