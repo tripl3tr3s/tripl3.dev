@@ -78,5 +78,5 @@ Branch, draft PR with `.github/pull_request_template.md`, human review, squash m
 ## Repository Notes
 
 - `components/*.backup` and `components/*.old` files are left-over backups — they are not imported anywhere
-- Both `package-lock.json` and `pnpm-lock.yaml` exist; use `pnpm` locally
+- `pnpm-lock.yaml` is the only lockfile; use `pnpm`, never npm
 - `public/` contains PDFs (certificates, publications) and images referenced by components
