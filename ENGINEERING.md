@@ -25,8 +25,10 @@ AI agents (Claude Code) write a share of the code here. Their commits carry a `C
 
 | Date | Decision | Status |
 | --- | --- | --- |
+| 2026-12-08 | [Protect `main` with a ruleset that requires CI](docs/decisions/2026-12-08-protect-main-with-a-ruleset.md) | Accepted |
+| 2026-12-08 | [pnpm is the only package manager; remove the npm lockfile](docs/decisions/2026-12-08-pnpm-is-the-only-package-manager.md) | Accepted |
 
-No records yet. Index and naming: [docs/decisions/](docs/decisions/README.md).
+Index and naming: [docs/decisions/](docs/decisions/README.md).
 
 ## Notable catches
 
