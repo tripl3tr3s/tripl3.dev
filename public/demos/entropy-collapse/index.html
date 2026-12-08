@@ -487,7 +487,7 @@
 
     <div class="btn-row">
       <button class="primary" id="stepBtn">Sample once</button>
-      <button id="autoBtn" data-umami-event="entropia-auto">Auto-run 40 steps</button>
+      <button id="autoBtn">Auto-run 40 steps</button>
       <button id="resetBtn" data-umami-event="entropia-reiniciar">Reset</button>
     </div>
   </div>
@@ -707,7 +707,8 @@
   });
   el('resetBtn').addEventListener('click', resetSim);
   el('autoBtn').addEventListener('click', () => {
-    if (autoTimer) stopAuto(); else startAuto();
+    // Tracked here, not with data-umami-event: the same button also stops a run.
+    if (autoTimer) stopAuto(); else { startAuto(); track('entropia-auto', { paso: step }); }
   });
 
   el('x1Slider').addEventListener('input', () => { el('x1Read').textContent = parseFloat(el('x1Slider').value).toFixed(2); resetSim(); });
